@@ -1,0 +1,26 @@
+body * {
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+}
+
+section{
+    border: solid 1px blue;
+    min-height: 100px;
+    min-width: 100px;
+    gap: 20px;
+}
+
+.container{
+    border: solid 1px olive;
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   display: flex;
+
+}

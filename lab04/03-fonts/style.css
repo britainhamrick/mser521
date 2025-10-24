@@ -1,0 +1,12 @@
+/* Make sure that your @import statement is at the top of your CSS file  */
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  box-sizing: border-box;
+  font-family: "Bitcount Grid Single", sans-serif;
+  margin: 2rem;
+}
