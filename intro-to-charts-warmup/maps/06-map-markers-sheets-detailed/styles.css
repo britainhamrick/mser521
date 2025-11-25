@@ -36,6 +36,15 @@ body {
     padding: 20px;
     font-size: 1.5rem;
 }
+
+#details img {
+    max-width: 100%;
+}
+
+.emoji{
+    font-size: 100px;
+}
+
 .details-content > div, .details-content > h3 {
     display: inline-block;
 
