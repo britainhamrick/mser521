@@ -19,7 +19,46 @@ header {
    SECTION 1
    ============================================*/
 
-/* Paste your styles for section 1 here from 03_video_intro/section1.css */
+#section-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0;
+  align-items: self-start;
+}
+
+#section-1 .media {
+  max-width: 40vw;
+  aspect-ratio: 5 / 4;
+  margin-top: 80px;
+  margin-left: 80px;
+}
+
+#section-1 a,
+#section-1 a:visited {
+  text-decoration: none;
+  color: white;
+}
+
+#section-1 h2 {
+  color: var(--matcha-green);
+  margin-bottom: 10px;
+}
+
+.content-styles {
+  padding: 80px 80px;
+}
+
+/* TODO: Add video-label styles here */
+.video-label {
+display: flex;
+align-items: center;
+gap: 20px;
+position: absolute;
+bottom: 24px;
+left: 24px;
+z-index: 5; 
+}
+/* TODO: Add responsive CSS here */
 
 /* ============================================
    SECTION 2 - WHAT WE DO

@@ -28,5 +28,13 @@
 }
 
 /* TODO: Add video-label styles here */
-
+.video-label {
+display: flex;
+align-items: center;
+gap: 20px;
+position: absolute;
+bottom: 24px;
+left: 24px;
+z-index: 5; 
+}
 /* TODO: Add responsive CSS here */
